@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Employee Dashboard - Lunch Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Employee Dashboard</h1>
+      <div>
+        <small id="empWelcome"></small>
+      </div>
+    </div>
+
+    <div class="row" style="margin-top:12px">
+      <div class="col card center">
+        <img id="profilePic" class="profile-img" src="" alt="profile" />
+        <h3 id="empName" style="margin:10px 0 2px 0"></h3>
+        <div class="small" id="empId"></div>
+      </div>
+
+      <div class="col card">
+        <h3>Lunch Actions</h3>
+        <div class="controls" style="margin-top:10px">
+          <button id="outBtn">Lunch OUT</button>
+          <button id="inBtn">Lunch IN</button>
+          <button id="signoutBtn" class="danger">Sign Out</button>
+        </div>
+
+        <div style="margin-top:12px">
+          <strong>Last Record</strong>
+          <div id="lastRecord" class="note">No record yet.</div>
+        </div>
+
+        <div style="margin-top:12px" class="card">
+          <strong>Camera Preview (for photo capture)</strong>
+          <div style="height:8px"></div>
+          <video id="video" width="260" height="180" autoplay muted style="border:1px solid #ddd;border-radius:6px"></video>
+          <canvas id="canvas" width="260" height="180" style="display:none"></canvas>
+          <div style="height:8px"></div>
+          <small class="small">Camera will be used to capture photo at OUT/IN. Allow camera permission.</small>
+        </div>
+      </div>
+    </div>
+
+    <div style="margin-top:18px" class="card">
+      <h3>Today's Records</h3>
+      <table class="table" id="recordsTable">
+        <thead><tr><th>Name</th><th>Out Time</th><th>In Time</th><th>Total</th><th>Status</th></tr></thead>
+        <tbody id="recordsBody"></tbody>
+      </table>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    initEmployeePage && initEmployeePage();
+  </script>
+</body>
+</html>

@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Employee Login - Lunch Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Employee Login — Lunch Time Tracker</h1>
+      <small>Enter registered mobile number (no password)</small>
+    </div>
+
+    <div class="row" style="margin-top:18px">
+      <div class="col card">
+        <label>Mobile Number</label>
+        <input id="mobile" class="input" placeholder="e.g. 9876543210" />
+        <div style="height:8px"></div>
+        <button id="sendOtpBtn">Send OTP (simulate)</button>
+
+        <div id="otpSection" style="display:none;margin-top:10px">
+          <label>Enter OTP</label>
+          <input id="otpInput" class="input" placeholder="Enter 4-digit OTP" />
+          <div style="height:8px"></div>
+          <button id="loginBtn">Login</button>
+        </div>
+
+        <p class="note">Sample registered mobile (for demo): <strong>9876543210</strong></p>
+      </div>
+
+      <div class="col card">
+        <h3 class="center">Admin Access</h3>
+        <p class="small center">Use this to go to the admin panel</p>
+        <div style="height:8px"></div>
+        <a href="admin.html"><button>Go to Admin Panel</button></a>
+        <p class="note">Admin password on admin panel: <strong>admin123</strong></p>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    // index page specific JS initialization
+    initIndexPage && initIndexPage();
+  </script>
+</body>
+</html>

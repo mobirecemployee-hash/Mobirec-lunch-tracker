@@ -1,0 +1,21 @@
+[
+  {
+    "id": 1,
+    "name": "Rahul Das",
+    "mobile": "9999",
+    "photo": "img/emp1.jpg"
+  },
+  {
+    "id": 2,
+    "name": "Sanjay Roy",
+    "mobile": "8888",
+    "photo": "img/emp2.jpg"
+  },
+  {
+    "id": 3,
+    "name": "Anjali Devi",
+    "mobile": "7777",
+    "photo": "img/emp3.jpg"
+  }
+]
+

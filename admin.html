@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Admin Panel - Lunch Tracker</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <h1>Admin Panel</h1>
+      <small>Enter admin password to view and manage records</small>
+    </div>
+
+    <div id="loginCard" class="card" style="margin-top:14px">
+      <label>Admin Password</label>
+      <input id="adminPass" class="input" placeholder="Enter admin password" />
+      <div style="height:8px"></div>
+      <button id="adminLoginBtn">Login</button>
+      <div id="adminMsg" style="margin-top:8px;color:#a11717"></div>
+    </div>
+
+    <div id="adminArea" style="display:none;margin-top:14px">
+      <div class="row">
+        <div class="col card">
+          <h3>All Employee Lunch Records</h3>
+          <table class="table" id="adminTable">
+            <thead><tr>
+              <th>Employee</th>
+              <th>Photo</th>
+              <th>Out Time</th>
+              <th>In Time</th>
+              <th>Total</th>
+              <th>Extra (mins)</th>
+              <th>Fine (₹)</th>
+              <th>Save Fine</th>
+            </tr></thead>
+            <tbody id="adminBody"></tbody>
+          </table>
+        </div>
+      </div>
+
+      <div style="margin-top:12px;display:flex;gap:12px;align-items:center">
+        <button id="exportBtn">Export Report (HTML)</button>
+        <button id="clearBtn" class="danger">Clear All Records</button>
+        <a href="index.html"><button>Back to Login</button></a>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <script>
+    initAdminPage && initAdminPage();
+  </script>
+</body>
+</html>
+
